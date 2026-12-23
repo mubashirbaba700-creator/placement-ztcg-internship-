@@ -1,0 +1,10 @@
+title = "Secret Scan Config"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Allow fake test tokens in unit tests"
+paths =[
+  '''tests/test_decoy_tokens\.py$''',
+]
